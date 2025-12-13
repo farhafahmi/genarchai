@@ -87,9 +87,32 @@ createdb genarchai
 - [ ] **Cost Estimation** (Ameen) - Training model
 - [ ] **Design Generation** (Farah) - API integration
 - [ ] **Renovation Module** (Gayathri) - Development
-- [ ] **Chatbot** (Sana) - OpenAI integration
+- [ ] **Chatbot** (Sana) - OpenAI integration-complete 
 - [ ] **Frontend Integration** - Pending
 - [ ] **Database Setup** - Pending
+## 🧩 Module Details
+### 🤖 DesignBot Module
+
+AI-powered architectural assistant built using FastAPI and OpenAI API.
+
+#### Features
+- House planning assistance
+- Low-budget design suggestions
+- Material recommendations
+- Space optimization ideas
+- Modern architectural concepts
+
+#### Tech Stack
+- FastAPI
+- Python
+- OpenAI API
+- Uvicorn
+
+#### Status
+✅ Phase 1 completed  
+✔ Core chatbot stable and locked  
+✔ API tested via Swagger UI
+
 
 ---
 
